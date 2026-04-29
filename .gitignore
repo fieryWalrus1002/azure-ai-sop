@@ -1,0 +1,59 @@
+# macOS and Linux .gitignore
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# macOS Finder/metadata
+.fseventsd
+Desktop.ini
+
+# macOS resource fork files
+*.ResourceFork
+
+# Linux system files
+*~
+.nfs*
+
+# Common editor/IDE files
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# Thumbnails
+._*
+Thumbs.db
+
+# Trash
+.Trash-*
+
+# Application logs
+*.log
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+node_modules/
+
+# General
+*.orig
+
+# Common secrets and environment files
+.env
+.env.*
+.secret
+secrets.*
+.envrc
+.pki/
